@@ -1,0 +1,222 @@
+[
+  {
+    "id": 3,
+    "fullName": "Max Verstappen",
+    "team": "Red Bull Racing",
+    "championships": 4,
+    "isActive": true,
+    "dateOfBirth": "1997-09-30",
+    "raceWins": ["Bahrain GP 2024", "Saudi Arabia GP 2024", "Japanese GP 2024", "Miami GP 2025"],
+    "modificationHistory": []
+  },
+  {
+    "id": 4,
+    "fullName": "Lando Norris",
+    "team": "McLaren",
+    "championships": 1,
+    "isActive": true,
+    "dateOfBirth": "1999-11-13",
+    "raceWins": ["Miami GP 2024", "Hungary GP 2024", "British GP 2025"],
+    "modificationHistory": []
+  },
+  {
+    "id": 81,
+    "fullName": "Oscar Piastri",
+    "team": "McLaren",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "2001-04-06",
+    "raceWins": ["Hungary GP 2024", "Azerbaijan GP 2024", "Belgian GP 2025"],
+    "modificationHistory": []
+  },
+  {
+    "id": 16,
+    "fullName": "Charles Leclerc",
+    "team": "Ferrari",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1997-10-16",
+    "raceWins": ["Monza GP 2024", "USA GP 2024", "Monaco GP 2025"],
+    "modificationHistory": []
+  },
+  {
+    "id": 44,
+    "fullName": "Lewis Hamilton",
+    "team": "Ferrari",
+    "championships": 7,
+    "isActive": true,
+    "dateOfBirth": "1985-01-07",
+    "raceWins": ["British GP 2021", "Spanish GP 2020", "Silverstone GP 2025"],
+    "modificationHistory": []
+  },
+  {
+    "id": 63,
+    "fullName": "George Russell",
+    "team": "Mercedes",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1998-02-15",
+    "raceWins": ["Brazil GP 2024", "Austrian GP 2025"],
+    "modificationHistory": []
+  },
+  {
+    "id": 12,
+    "fullName": "Kimi Antonelli",
+    "team": "Mercedes",
+    "championships": 1,
+    "isActive": true,
+    "dateOfBirth": "2006-08-25",
+    "raceWins": ["Spanish GP 2026", "USA GP 2026"],
+    "modificationHistory": []
+  },
+  {
+    "id": 14,
+    "fullName": "Fernando Alonso",
+    "team": "Aston Martin",
+    "championships": 2,
+    "isActive": true,
+    "dateOfBirth": "1981-07-29",
+    "raceWins": ["Hungary GP 2003", "Malaysia GP 2005"],
+    "modificationHistory": []
+  },
+  {
+    "id": 18,
+    "fullName": "Lance Stroll",
+    "team": "Aston Martin",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1998-10-29",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 10,
+    "fullName": "Pierre Gasly",
+    "team": "Alpine",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1996-02-07",
+    "raceWins": ["Italian GP 2020"],
+    "modificationHistory": []
+  },
+  {
+    "id": 43,
+    "fullName": "Franco Colapinto",
+    "team": "Alpine",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "2003-05-27",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 23,
+    "fullName": "Alexander Albon",
+    "team": "Williams",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1996-03-23",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 55,
+    "fullName": "Carlos Sainz",
+    "team": "Williams",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1994-09-01",
+    "raceWins": ["British GP 2024", "Singapore GP 2024"],
+    "modificationHistory": []
+  },
+  {
+    "id": 41,
+    "fullName": "Arvid Lindblad",
+    "team": "RB",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "2007-08-08",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 30,
+    "fullName": "Liam Lawson",
+    "team": "RB",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "2002-02-11",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 27,
+    "fullName": "Nico Hulkenberg",
+    "team": "Audi",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1987-08-19",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 5,
+    "fullName": "Gabriel Bortoleto",
+    "team": "Audi",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "2004-10-14",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 31,
+    "fullName": "Esteban Ocon",
+    "team": "Haas",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1996-09-17",
+    "raceWins": ["Hungary GP 2021"],
+    "modificationHistory": []
+  },
+  {
+    "id": 87,
+    "fullName": "Oliver Bearman",
+    "team": "Haas",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "2005-05-08",
+    "raceWins": [],
+    "modificationHistory": []
+  },
+  {
+    "id": 11,
+    "fullName": "Sergio Perez",
+    "team": "Cadillac",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1990-01-26",
+    "raceWins": ["Azerbaijan GP 2023", "Saudi Arabia GP 2023"],
+    "modificationHistory": []
+  },
+  {
+    "id": 77,
+    "fullName": "Valtteri Bottas",
+    "team": "Cadillac",
+    "championships": 0,
+    "isActive": true,
+    "dateOfBirth": "1989-08-28",
+    "raceWins": ["Russian GP 2017", "USA GP 2021"],
+    "modificationHistory": []
+  },
+  {
+    "id": 33,
+    "fullName": "Daniel Ricciardo",
+    "team": "—",
+    "championships": 0,
+    "isActive": false,
+    "dateOfBirth": "1989-07-01",
+    "raceWins": ["Spanish GP 2018", "Monaco GP 2018"],
+    "modificationHistory": []
+  }
+]
