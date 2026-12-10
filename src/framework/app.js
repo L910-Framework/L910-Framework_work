@@ -52,7 +52,7 @@ class Application {
     }
 
     handleError(err, req, res) {
-        console.error('❌ Error:', err.message);
+        console.error('Error:', err.message);
         if (res.writableEnded) return;
         res.status(err.statusCode || 500).json({ error: err.message || 'Internal Server Error' });
     }
