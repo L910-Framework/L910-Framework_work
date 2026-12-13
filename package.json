@@ -1,0 +1,8 @@
+{
+"name": "l910-framework",
+"version": "1.0.0",
+"description": "Custom Node.js web framework + F1 app (cars & drivers)",
+"main": "src/index.js",
+"scripts": { "start": "node src/index.js" },
+"license": "ISC"
+}
