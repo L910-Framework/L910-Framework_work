@@ -1,16 +1,15 @@
-const app = require('./framework/app');
+const Application = require('./framework/app');
 const routes = require('./app/routes');
+const app = new Application();
 
-// Подключаем маршруты приложения к фреймворку
-routes(app);
-
-// Обработчик глобальных ошибок, чтобы сервер не падал (Требование ТЗ п.5)
-app.use((err, req, res) => {
-    console.error('Global Error:', err.message);
-    res.status(500).json({ error: 'Internal Server Error' });
+app.use((req, res, next) => {
+    console.log(`[${new Date().toISOString()}] ${req.method} ${req.url}`);
+    next();
 });
 
-const PORT = 3000;
+routes(app);
+
+const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
     console.log(`🚀 Server is running on http://localhost:${PORT}`);
 });
